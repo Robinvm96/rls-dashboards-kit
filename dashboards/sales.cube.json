@@ -1,0 +1,17 @@
+{
+  "dashboard": "sales",
+  "title": "Sales 2026",
+  "source": "data/raw_data.csv",
+  "dimensions": [
+    {"name": "month", "type": "time"},
+    {"name": "region", "type": "entity"},
+    {"name": "store", "type": "entity"},
+    {"name": "product_group", "type": "category"}
+  ],
+  "measures": [
+    {"name": "revenue", "aggregation": "sum", "unit": "USD"},
+    {"name": "margin", "aggregation": "sum", "unit": "USD"},
+    {"name": "quantity", "aggregation": "sum", "unit": "units"}
+  ],
+  "rls_columns": ["region", "store", "customer"]
+}

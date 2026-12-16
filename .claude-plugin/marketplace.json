@@ -1,0 +1,11 @@
+{
+  "name": "rls-dashboards-kit",
+  "owner": { "name": "RLS Dashboards starter kit" },
+  "plugins": [
+    {
+      "name": "rls-dashboards",
+      "source": "./plugin",
+      "description": "Build dashboards in chat and share them through Google Cloud Storage with row-level security by default."
+    }
+  ]
+}

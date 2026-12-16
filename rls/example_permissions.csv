@@ -1,0 +1,5 @@
+email,column,value
+ceo.example@example.com,region,*
+region1.lead@example.com,region,Region 1
+store.manager@example.com,store,S03
+store.manager@example.com,customer,C017

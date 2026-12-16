@@ -1,0 +1,6 @@
+{
+  "name": "rls-dashboards",
+  "version": "0.1.0",
+  "description": "Build dashboards in chat and share them through Google Cloud Storage with row-level security by default.",
+  "author": { "name": "RLS Dashboards starter kit" }
+}

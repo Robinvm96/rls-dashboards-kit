@@ -1,0 +1,5 @@
+config.env
+build/
+__pycache__/
+permissions.csv
+CLAUDE.md

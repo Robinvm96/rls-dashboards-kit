@@ -1,0 +1,45 @@
+entity_type,entity_id,name,belongs_to
+region,Region 1,Region 1,
+region,Region 2,Region 2,
+region,Region 3,Region 3,
+region,Region 4,Region 4,
+store,S01,Harbor Store,Region 1
+store,S02,Dike Store,Region 1
+store,S03,Moor Store,Region 1
+store,S04,Alpine Store,Region 2
+store,S05,Lake Store,Region 2
+store,S06,River Store,Region 3
+store,S07,Heath Store,Region 3
+store,S08,Valley Store,Region 4
+store,S09,Bridge Store,Region 4
+store,S10,Forest Store,Region 4
+customer,C001,Customer C001,S02
+customer,C002,Customer C002,S01
+customer,C003,Customer C003,S05
+customer,C004,Customer C004,S04
+customer,C005,Customer C005,S04
+customer,C006,Customer C006,S03
+customer,C007,Customer C007,S02
+customer,C008,Customer C008,S09
+customer,C009,Customer C009,S02
+customer,C010,Customer C010,S10
+customer,C011,Customer C011,S07
+customer,C012,Customer C012,S01
+customer,C013,Customer C013,S01
+customer,C014,Customer C014,S02
+customer,C015,Customer C015,S04
+customer,C016,Customer C016,S04
+customer,C017,Customer C017,S06
+customer,C018,Customer C018,S10
+customer,C019,Customer C019,S01
+customer,C020,Customer C020,S09
+customer,C021,Customer C021,S04
+customer,C022,Customer C022,S09
+customer,C023,Customer C023,S07
+customer,C024,Customer C024,S04
+customer,C025,Customer C025,S08
+customer,C026,Customer C026,S10
+customer,C027,Customer C027,S05
+customer,C028,Customer C028,S01
+customer,C029,Customer C029,S03
+customer,C030,Customer C030,S07
