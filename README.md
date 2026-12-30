@@ -1,5 +1,7 @@
 # RLS Dashboards starter kit
 
+New Claude prompts, tools and skills, regularly: [subscribe to Prompt & Practice](https://promptandpracticeai.substack.com/subscribe).
+
 Build dashboards by chatting with Claude, and share them with people who don't have a Claude account. Every person only sees their own rows: row-level security (RLS) is on by default.
 
 - **One template per dashboard**, one page per person. When you share, the kit takes the template, filters the data with your RLS table and writes that person's numbers into their copy. Nobody's page contains anybody else's data.
